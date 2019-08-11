@@ -44,7 +44,7 @@ Usage
 
 __Do not know how to get custom weapons in the game? The simplest way👇__
 
-`open console(`), sv_cheats 3, give weapon_balabalabala`
+`open console, sv_cheats 3, give weapon_balabalabala`
 
 
 ----------
